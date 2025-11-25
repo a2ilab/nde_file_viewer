@@ -1,0 +1,12 @@
+# NDE File Viewer - Build Dependencies
+# Run: pip install -r requirements_build.txt
+
+# Core dependencies
+PySide6>=6.5.0
+h5py>=3.9.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+qtawesome>=1.2.0
+
+# Build tools
+pyinstaller>=6.0.0
